@@ -1,0 +1,77 @@
+body{
+    background-color: dodgerblue;
+    color: white;
+    margin: 0px;
+    padding: 0px;
+    font-size: 1rem; 
+      /* 1 * 16 */
+}
+
+
+
+header{
+    background-color: rgb(115, 115, 224);
+    display: flex;
+    padding: 8px;
+    justify-content: space-between;
+}
+
+header .logo{
+    display: flex;
+    justify-content: space-around;
+    width: 250px;
+}
+
+h1{
+    margin-right: 15px;
+    color: darkblue;
+}
+.logo img{
+    width: 70px;
+    border-radius: 10px;
+}
+
+nav{
+    width: 400px;
+    font-size: 2rem;
+
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+}
+nav ul li{
+       
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: wheat;
+}
+
+nav ul li a:hover{
+    background-color: rgb(105, 78, 105);
+}
+
+
+main{
+    /* text-align: center; */
+    width: 100%;
+}
+
+main section{
+    text-align: center;
+}
+main div{
+    display: inline-block;
+    width: 250px;
+    height: max-content;
+    margin: 8px;
+    /* margin-right: 60px; */
+}
+main div img{
+    width: 150px;
+    height: 200px;
+}
